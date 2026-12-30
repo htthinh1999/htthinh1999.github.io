@@ -6,8 +6,7 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Copy website files
 COPY index.html /usr/share/nginx/html/
-COPY style.css /usr/share/nginx/html/
-COPY script.js /usr/share/nginx/html/
+COPY photos/ /usr/share/nginx/html/photos/
 COPY profile-photo.png /usr/share/nginx/html/
 COPY SoftwareEngineer_HuynhTanThinh.pdf /usr/share/nginx/html/
 COPY site.webmanifest /usr/share/nginx/html/
