@@ -16,5 +16,7 @@ The "Moments along the way" section of `index.html` shows these files.
 
 The Facebook post (Netherlands trip) and LinkedIn post (Scrum Master ceremony) are linked from the captions.
 
+`social-en.jpg` and `social-vi.jpg` (1200×630) are the link previews for social media, used by the `og:image` tags in `index.html` and `vi/index.html`.
+
 To add a photo, copy a `<figure>` in the `#gallery` section of `index.html` and set `--r` to width ÷ height.
 Recommended: JPEG, ~800–1400px wide. Photos keep their own shape, nothing is cropped.
