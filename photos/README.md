@@ -6,6 +6,7 @@ The "Moments along the way" section of `index.html` shows these files.
 |---|---|---|
 | `tech-support-team.jpg` | Technical Support Team — onsite Netherlands | ✅ |
 | `google-cloud-event.jpg` | Google Cloud event in Switzerland | ✅ |
+| `kikker-team-2022.jpg` | Kikker Team — Infodation Viet Nam | ✅ |
 | `robotech-class.mp4` (+ `robotech-class-poster.jpg`) | Robotech class video — AMY Hub | ✅ |
 | `fpt-digital-race-2018.jpg` | FPT Digital Race 2018 | ✅ |
 | `olp18-icpc2018.jpg` | OLP'18 & ACM/ICPC Asia Hanoi 2018 | ✅ |
