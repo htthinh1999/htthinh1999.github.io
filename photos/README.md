@@ -1,6 +1,6 @@
 # Gallery media
 
-The 3D gallery carousel loads these files. Missing files show a placeholder card — nothing breaks.
+The "Moments along the way" section of `index.html` shows these files.
 
 | File | Content | Status |
 |---|---|---|
@@ -14,7 +14,7 @@ The 3D gallery carousel loads these files. Missing files show a placeholder card
 | `acm-icpc-school-2020.jpg` | 2nd Place ACM/ICPC (School-Level) 2020 | ✅ |
 | `honor-olympics-2019.jpg` | Certificate of Honor — 2019 Informatics Olympics | ✅ |
 
-The Facebook post (Netherlands trip) and LinkedIn post (Scrum Master ceremony) are embedded
-as iframes in the "Featured posts" row of the gallery section in `index.html`.
+The Facebook post (Netherlands trip) and LinkedIn post (Scrum Master ceremony) are linked from the captions.
 
-Recommended for new photos: JPEG, ~800–1400px wide (cards crop to ~4:3).
+To add a photo, copy a `<figure>` in the `#gallery` section of `index.html` and set `--r` to width ÷ height.
+Recommended: JPEG, ~800–1400px wide. Photos keep their own shape, nothing is cropped.
